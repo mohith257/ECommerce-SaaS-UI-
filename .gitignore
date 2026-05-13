@@ -1,0 +1,64 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Vite
+dist/
+.vite/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-workspace
+*.sublime-project
+
+# Build output
+build/
+out/
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.log
+
+# npm
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Testing
+coverage/
+.nyc_output/
+
+# Misc
+.cache/
+.eslintcache
+.stylelintcache
+dist-ssr/
+*.local
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Development tools
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Editor temporary files
+*.tmp
+*.bak
+*.swp
